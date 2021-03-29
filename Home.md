@@ -13,11 +13,10 @@ Welcome to the bitcoin-shop wiki!
         this.mockMvc = MockMvcBuilders.webAppContextSetup(webApplicationContext)
                 .apply(springSecurity()).build();
     } 이유??
-  *Spring Security의 기본 CSRF 설정에서는 GET, HEAD, TRACE, OPTIONS 메소드 요청에 대해서는 CSRF를 면제(allow)해서 POST에서만 403이 적용됩니다.
-
-더 정확히는 @SpringBootApplication 애노테이션이 @EnableAutoConfiguration을 포함하여 적용하기 떄문입니다. ↩
-
-CSRF에 대해서는 자세히 얘기하는 것을 다음으로 미루겠습니다만, 백엔드가 View(JSP 등)을 직접 핸들링 하던 시절의 보안 수단중 하나입니다. ↩
+  * Spring Security의 기본 CSRF 설정에서는 GET, HEAD, TRACE, OPTIONS 메소드 요청에 대해서는 CSRF를 면제(allow)해서 POST에서만 403이 적용됩니다.
+    더 정확히는 @SpringBootApplication 애노테이션이 @EnableAutoConfiguration을 포함하여 적용하기 떄문입니다.
+    CSRF에 대해서는 자세히 얘기하는 것을 다음으로 미루겠습니다만, 백엔드가 View(JSP 등)을 직접 핸들링 하던 시절의 보안 수단중 하나입니다.
+  * @EnableSecurity 없어도 되는것같은데..
   
 
 * **[일지]**
