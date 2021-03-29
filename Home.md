@@ -7,4 +7,4 @@ Welcome to the bitcoin-shop wiki!
   * 테스트코드에서 jpa n+1 발생시키려고 했는데 안되서보니 영속성컨텍스트때문에 발생안한듯.. entityManaber.clear 로 초기화해줘야 발생.
 
 * **[일지]**
-  * [2021-03-27]()
+  * [2021-03-27](https://github.com/ingduk2/bitcoin-shop/wiki/2021-03-27)
