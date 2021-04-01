@@ -1,0 +1,1 @@
+*[n + 1][1](https://woowacourse.github.io/javable/post/2020-10-21-jpa-fetch-join-paging/)
