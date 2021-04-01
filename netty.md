@@ -1,0 +1,2 @@
+*[client reconnect][1](https://www.programmersought.com/article/8990630356/) [2](https://groups.google.com/g/netty-ko/c/lncLZJMnGTk) [3](https://emong.tistory.com/160)  
+*[thread model][1](https://effectivesquid.tistory.com/entry/Netty%EC%9D%98-%EC%8A%A4%EB%A0%88%EB%93%9C-%EB%AA%A8%EB%8D%B8)
