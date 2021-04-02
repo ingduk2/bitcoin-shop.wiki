@@ -9,3 +9,6 @@
 
 * [EventListener]
   * [도메인 예제](https://brunch.co.kr/@springboot/422)
+
+* [외부 api가이드]
+  * https://cheese10yun.github.io/spring-guide-api-call/
