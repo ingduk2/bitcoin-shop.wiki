@@ -3,5 +3,9 @@
 [3](https://woowabros.github.io/experience/2020/05/13/rest-docs.html)
 [4](https://huisam.tistory.com/entry/RESTDocs)
 
-* [설정파일 우선순위]
-  * [1](https://www.whiteship.me/spring-boot-external-config/)
+* [설정파일]
+  * [우선순위](https://www.whiteship.me/spring-boot-external-config/)
+  * [설정파일만들기](https://blog.neonkid.xyz/217)
+
+* [EventListener]
+  * [도메인 예제](https://brunch.co.kr/@springboot/422)
