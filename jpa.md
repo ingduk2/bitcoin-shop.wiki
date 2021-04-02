@@ -1,1 +1,2 @@
-*[n + 1][1](https://woowacourse.github.io/javable/post/2020-10-21-jpa-fetch-join-paging/)
+* [n + 1][1](https://woowacourse.github.io/javable/post/2020-10-21-jpa-fetch-join-paging/)[2](https://www.popit.kr/jpa-n1-%EB%B0%9C%EC%83%9D%EC%9B%90%EC%9D%B8%EA%B3%BC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95/)
+* [fetch join + pagination 주의점](https://woowacourse.github.io/javable/post/2020-10-21-jpa-fetch-join-paging/)
